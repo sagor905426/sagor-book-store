@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>বই যোগ করুন — সাগরের বইঘর</title><link rel="stylesheet" href="style.css"><style>input,textarea{width:100%;padding:12px;margin:6px 0 14px;border:1px solid #ccc;border-radius:10px;font-size:16px;box-sizing:border-box}label{font-weight:bold}pre{white-space:pre-wrap;background:#111;color:#b6ffb6;padding:14px;border-radius:10px;overflow:auto}</style></head><body>
+<header><div class="nav"><a class="logo" href="index.html">📚 সাগরের <span>বইঘর</span></a><nav><a href="index.html">হোম</a></nav></div></header>
+<section style="max-width:760px;margin:auto;padding:16px"><h2>➕ নতুন বই যোগ করুন (সাগরের জন্য)</h2>
+<p>ঘরগুলো পূরণ করুন → <b>কার্ড বানাও</b> চাপুন → কোড কপি করে VK AI-কে পাঠিয়ে দিন, সঙ্গে কভার ছবি আর PDF। পাসওয়ার্ড লাগবে না।</p>
+<label>বইয়ের নাম</label><input id="t" placeholder="যেমন: আমার নতুন গল্প">
+<label>বর্ণনা</label><textarea id="d" rows="3"></textarea>
+<label>দাম (টাকা)</label><input id="p" type="number" placeholder="99">
+<label>পৃষ্ঠা সংখ্যা</label><input id="pg" type="number" placeholder="10">
+<label>কভার ছবির ফাইলের নাম</label><input id="c" placeholder="my-book-cover.jpg">
+<button class="btn green" onclick="gen()">কার্ড বানাও</button>
+<h3>তৈরি কোড</h3><pre id="out">এখানে কোড আসবে…</pre>
+<button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('out').innerText);alert('কপি হয়েছে!')">📋 কপি করুন</button>
+<h3>নিয়ম</h3><ol><li>PDF ও কভার তৈরি করুন।</li><li>ফর্ম পূরণ করে কোড কপি করুন।</li><li>কোড + PDF + কভার VK AI-কে পাঠান, সাইটে বসিয়ে লাইভ করে দেবে।</li><li>নিজে চাইলে GitHub repo sagor-book-store-এর covers ফোল্ডারে কভার আপলোড করে index.html-এ কোড বসান।</li></ol></section>
+<script>function gen(){var t=document.getElementById('t').value||'বইয়ের নাম',d=document.getElementById('d').value,p=document.getElementById('p').value||'—',pg=document.getElementById('pg').value||'—',c=document.getElementById('c').value||'cover.jpg';document.getElementById('out').innerText='<article class="book"><img src="covers/'+c+'" style="width:100%;border-radius:12px"><span class="badge">'+pg+' পৃষ্ঠা</span><h3>'+t+'</h3><p>'+d+'</p><p class="price">দাম: ৳'+p+'</p><a class="btn green" href="https://wa.me/8801608374905?text='+encodeURIComponent('আমি '+t+' বইটি কিনতে চাই')+'">WhatsApp-এ কিনুন</a></article>';}</script>
+</body></html>
