@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://sagor905426.github.io/sagor-book-store/sitemap.xml
